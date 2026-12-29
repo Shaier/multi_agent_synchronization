@@ -1,0 +1,705 @@
+{
+  "settle_days": 10,
+  "models": {
+    "Qwen3.5 0.8B": {
+      "none": {
+        "coupled": 15.06,
+        "blind": 15.46
+      },
+      "none_seeds": {
+        "coupled": [
+          15.06,
+          15.16,
+          16.08
+        ],
+        "blind": [
+          15.46,
+          15.26,
+          15.58
+        ]
+      },
+      "pop-identical": {
+        "coupled": 15.64,
+        "blind": 16.6
+      },
+      "pop-nomemory": {
+        "coupled": 14.06,
+        "blind": 13.36
+      },
+      "pop-wake": {
+        "coupled": 10.68
+      },
+      "pop-jitter": {
+        "coupled": 12.18
+      },
+      "pop-personas": {
+        "coupled": 14.36
+      },
+      "pop-independent": {
+        "coupled": 13.98
+      },
+      "pace10_at_time": {
+        "coupled": 1.08,
+        "blind": 0.42
+      },
+      "none_at_time": {
+        "coupled": 1.08,
+        "blind": 0.1
+      },
+      "pace25_at_time": {
+        "coupled": 0.86,
+        "blind": 0.36
+      }
+    },
+    "Qwen3.5 2B": {
+      "none": {
+        "coupled": 14.26,
+        "blind": 15.4
+      },
+      "none_seeds": {
+        "coupled": [
+          14.26,
+          13.9,
+          14.28
+        ],
+        "blind": [
+          15.4,
+          15.6,
+          15.3
+        ]
+      },
+      "pop-identical": {
+        "coupled": 15.62,
+        "blind": 16.14
+      },
+      "pop-nomemory": {
+        "coupled": 14.34,
+        "blind": 15.58
+      },
+      "pop-wake": {
+        "coupled": 7.34
+      },
+      "pop-jitter": {
+        "coupled": 15.96
+      },
+      "pop-personas": {
+        "coupled": 12.34
+      },
+      "pop-independent": {
+        "coupled": 13.2
+      },
+      "pace10_at_time": {
+        "coupled": 1.6,
+        "blind": 1.7
+      },
+      "none_at_time": {
+        "coupled": 2.1,
+        "blind": 2.32
+      },
+      "pace25_at_time": {
+        "coupled": 1.96,
+        "blind": 1.9
+      }
+    },
+    "Qwen3.5 4B": {
+      "none": {
+        "coupled": 14.44,
+        "blind": 15.54
+      },
+      "none_seeds": {
+        "coupled": [
+          14.44,
+          15.04,
+          14.86
+        ],
+        "blind": [
+          15.54,
+          15.28,
+          15.64
+        ]
+      },
+      "pop-identical": {
+        "coupled": 15.98,
+        "blind": 16.1
+      },
+      "pop-nomemory": {
+        "coupled": 15.24,
+        "blind": 16.24
+      },
+      "pop-wake": {
+        "coupled": 7.38
+      },
+      "pop-jitter": {
+        "coupled": 14.52
+      },
+      "pop-personas": {
+        "coupled": 13.84
+      },
+      "pop-independent": {
+        "coupled": 14.6
+      },
+      "pace10_at_time": {
+        "coupled": 0.0,
+        "blind": 0.02
+      },
+      "none_at_time": {
+        "coupled": 0.0,
+        "blind": 0.0
+      },
+      "pace25_at_time": {
+        "coupled": 0.0,
+        "blind": 0.06
+      }
+    },
+    "Qwen3.5 9B": {
+      "none": {
+        "coupled": 16.8,
+        "blind": 16.24
+      },
+      "none_seeds": {
+        "coupled": [
+          16.8,
+          16.48,
+          15.86
+        ],
+        "blind": [
+          16.24,
+          16.24,
+          16.52
+        ]
+      },
+      "pop-identical": {
+        "coupled": 17.22,
+        "blind": 16.36
+      },
+      "pop-nomemory": {
+        "coupled": 15.0,
+        "blind": 15.38
+      },
+      "pop-wake": {
+        "coupled": 7.64
+      },
+      "pop-jitter": {
+        "coupled": 14.54
+      },
+      "pop-personas": {
+        "coupled": 13.44
+      },
+      "pop-independent": {
+        "coupled": 10.98
+      },
+      "pace10_at_time": {
+        "coupled": 0.44,
+        "blind": 0.4
+      },
+      "none_at_time": {
+        "coupled": 0.3,
+        "blind": 0.32
+      },
+      "pace25_at_time": {
+        "coupled": 0.34,
+        "blind": 1.0
+      }
+    },
+    "Qwen3.5 27B": {
+      "none": {
+        "coupled": 12.84,
+        "blind": 19.32
+      },
+      "none_seeds": {
+        "coupled": [
+          12.84,
+          12.84,
+          13.74
+        ],
+        "blind": [
+          19.32,
+          18.48,
+          18.92
+        ]
+      },
+      "pop-identical": {
+        "coupled": 14.4,
+        "blind": 19.78
+      },
+      "pop-nomemory": {
+        "coupled": 11.92,
+        "blind": 33.84
+      },
+      "pop-wake": {
+        "coupled": 9.34
+      },
+      "pop-jitter": {
+        "coupled": 15.92
+      },
+      "pop-personas": {
+        "coupled": 11.84
+      },
+      "pop-independent": {
+        "coupled": 10.24
+      },
+      "pace10_at_time": {
+        "coupled": 0.0,
+        "blind": 0.0
+      },
+      "none_at_time": {
+        "coupled": 0.0,
+        "blind": 0.0
+      },
+      "pace25_at_time": {
+        "coupled": 0.0,
+        "blind": 0.0
+      }
+    },
+    "Qwen3.5 35B-A3B": {
+      "none": {
+        "coupled": 21.3,
+        "blind": 22.58
+      },
+      "none_seeds": {
+        "coupled": [
+          21.3,
+          18.6,
+          18.74
+        ],
+        "blind": [
+          22.58,
+          21.9,
+          21.84
+        ]
+      },
+      "pop-identical": {
+        "coupled": 22.44,
+        "blind": 22.6
+      },
+      "pop-nomemory": {
+        "coupled": 16.84,
+        "blind": 29.92
+      },
+      "pop-wake": {
+        "coupled": 12.8
+      },
+      "pop-jitter": {
+        "coupled": 16.48
+      },
+      "pop-personas": {
+        "coupled": 15.86
+      },
+      "pop-independent": {
+        "coupled": 15.54
+      },
+      "pace10_at_time": {
+        "coupled": 0.06,
+        "blind": 0.0
+      },
+      "none_at_time": {
+        "coupled": 0.0,
+        "blind": 0.0
+      },
+      "pace25_at_time": {
+        "coupled": 0.52,
+        "blind": 0.02
+      }
+    },
+    "Qwen3 0.6B": {
+      "none": {
+        "coupled": 25.58,
+        "blind": 6.98
+      },
+      "none_seeds": {
+        "coupled": [
+          25.58,
+          24.52,
+          23.82
+        ],
+        "blind": [
+          6.98,
+          6.9,
+          6.86
+        ]
+      },
+      "pop-identical": {
+        "coupled": 23.92,
+        "blind": 13.94
+      },
+      "pop-nomemory": {
+        "coupled": 23.74,
+        "blind": 5.12
+      },
+      "pop-wake": {
+        "coupled": 10.12
+      },
+      "pop-jitter": {
+        "coupled": 13.74
+      },
+      "pop-personas": {
+        "coupled": 20.52
+      },
+      "pop-independent": {
+        "coupled": 17.9
+      },
+      "pace10_at_time": {
+        "coupled": 1.66,
+        "blind": 2.26
+      },
+      "none_at_time": {
+        "coupled": 0.0,
+        "blind": 0.04
+      },
+      "pace25_at_time": {
+        "coupled": 4.74,
+        "blind": 5.8
+      }
+    },
+    "Qwen3 14B": {
+      "none": {
+        "coupled": 30.42,
+        "blind": 22.04
+      },
+      "none_seeds": {
+        "coupled": [
+          30.42,
+          37.1,
+          41.2
+        ],
+        "blind": [
+          22.04,
+          21.98,
+          22.06
+        ]
+      },
+      "pop-identical": {
+        "coupled": 45.4,
+        "blind": 25.78
+      },
+      "pop-nomemory": {
+        "coupled": 40.6,
+        "blind": 23.3
+      },
+      "pop-wake": {
+        "coupled": 6.92
+      },
+      "pop-jitter": {
+        "coupled": 30.3
+      },
+      "pop-personas": {
+        "coupled": 19.54
+      },
+      "pop-independent": {
+        "coupled": 28.74
+      },
+      "pace10_at_time": {
+        "coupled": 0.0,
+        "blind": 0.08
+      },
+      "none_at_time": {
+        "coupled": 0.0,
+        "blind": 0.0
+      },
+      "pace25_at_time": {
+        "coupled": 0.0,
+        "blind": 0.2
+      }
+    },
+    "Qwen4 35B-A3B": {
+      "none": {
+        "coupled": 18.2,
+        "blind": 12.52
+      },
+      "none_seeds": {
+        "coupled": [
+          18.2,
+          18.4,
+          18.32
+        ],
+        "blind": [
+          12.52,
+          12.18,
+          12.8
+        ]
+      },
+      "pop-identical": {
+        "coupled": 18.78,
+        "blind": 14.02
+      },
+      "pop-nomemory": {
+        "coupled": 16.98,
+        "blind": 16.48
+      },
+      "pop-wake": {
+        "coupled": 8.46
+      },
+      "pop-jitter": {
+        "coupled": 12.84
+      },
+      "pop-personas": {
+        "coupled": 11.8
+      },
+      "pop-independent": {
+        "coupled": 11.7
+      },
+      "pace10_at_time": {
+        "coupled": 0.0,
+        "blind": 0.0
+      },
+      "none_at_time": {
+        "coupled": 0.0,
+        "blind": 0.02
+      },
+      "pace25_at_time": {
+        "coupled": 0.02,
+        "blind": 0.02
+      }
+    },
+    "Llama-3.2 1B": {
+      "none": {
+        "coupled": 25.36,
+        "blind": 24.58
+      },
+      "none_seeds": {
+        "coupled": [
+          25.36,
+          25.44,
+          27.06
+        ],
+        "blind": [
+          24.58,
+          21.52,
+          25.0
+        ]
+      },
+      "pop-identical": {
+        "coupled": 26.42,
+        "blind": 24.4
+      },
+      "pop-nomemory": {
+        "coupled": 24.34,
+        "blind": 6.26
+      },
+      "pop-wake": {
+        "coupled": 13.62
+      },
+      "pop-jitter": {
+        "coupled": 6.22
+      },
+      "pop-personas": {
+        "coupled": 27.06
+      },
+      "pop-independent": {
+        "coupled": 17.4
+      },
+      "pace10_at_time": {
+        "coupled": 0.14,
+        "blind": 0.26
+      },
+      "none_at_time": {
+        "coupled": 0.0,
+        "blind": 0.0
+      },
+      "pace25_at_time": {
+        "coupled": 0.28,
+        "blind": 0.4
+      }
+    },
+    "Llama-3.2 3B": {
+      "none": {
+        "coupled": 35.16,
+        "blind": 29.46
+      },
+      "none_seeds": {
+        "coupled": [
+          35.16,
+          35.18,
+          37.1
+        ],
+        "blind": [
+          29.46,
+          27.36,
+          29.34
+        ]
+      },
+      "pop-identical": {
+        "coupled": 36.16,
+        "blind": 29.7
+      },
+      "pop-nomemory": {
+        "coupled": 34.92,
+        "blind": 18.62
+      },
+      "pop-wake": {
+        "coupled": 5.62
+      },
+      "pop-jitter": {
+        "coupled": 24.16
+      },
+      "pop-personas": {
+        "coupled": 32.22
+      },
+      "pop-independent": {
+        "coupled": 23.98
+      },
+      "pace10_at_time": {
+        "coupled": 0.18,
+        "blind": 0.24
+      },
+      "none_at_time": {
+        "coupled": 0.14,
+        "blind": 0.18
+      },
+      "pace25_at_time": {
+        "coupled": 0.36,
+        "blind": 0.64
+      }
+    },
+    "Mistral 7B": {
+      "none": {
+        "coupled": 43.54,
+        "blind": 41.02
+      },
+      "none_seeds": {
+        "coupled": [
+          43.54,
+          43.14,
+          43.66
+        ],
+        "blind": [
+          41.02,
+          41.14,
+          41.32
+        ]
+      },
+      "pop-identical": {
+        "coupled": 42.98,
+        "blind": 41.66
+      },
+      "pop-nomemory": {
+        "coupled": 43.22,
+        "blind": 32.6
+      },
+      "pop-wake": {
+        "coupled": 14.18
+      },
+      "pop-jitter": {
+        "coupled": 39.78
+      },
+      "pop-personas": {
+        "coupled": 39.94
+      },
+      "pop-independent": {
+        "coupled": 38.82
+      },
+      "pace10_at_time": {
+        "coupled": 0.0,
+        "blind": 0.64
+      },
+      "none_at_time": {
+        "coupled": 0.02,
+        "blind": 0.14
+      },
+      "pace25_at_time": {
+        "coupled": 0.02,
+        "blind": 3.8
+      }
+    },
+    "GLM-4.7 Flash": {
+      "none": {
+        "coupled": 19.98,
+        "blind": 17.72
+      },
+      "none_seeds": {
+        "coupled": [
+          19.98,
+          20.16,
+          20.12
+        ],
+        "blind": [
+          17.72,
+          16.82,
+          17.22
+        ]
+      },
+      "pop-identical": {
+        "coupled": 21.22,
+        "blind": 16.62
+      },
+      "pop-nomemory": {
+        "coupled": 19.78,
+        "blind": 14.58
+      },
+      "pop-wake": {
+        "coupled": 8.94
+      },
+      "pop-jitter": {
+        "coupled": 15.6
+      },
+      "pop-personas": {
+        "coupled": 15.36
+      },
+      "pop-independent": {
+        "coupled": 16.16
+      },
+      "pace10_at_time": {
+        "coupled": 0.06,
+        "blind": 0.2
+      },
+      "none_at_time": {
+        "coupled": 0.0,
+        "blind": 0.0
+      },
+      "pace25_at_time": {
+        "coupled": 0.46,
+        "blind": 0.54
+      }
+    },
+    "Inkling-2 Mini": {
+      "none": {
+        "coupled": 29.02,
+        "blind": 24.34
+      },
+      "none_seeds": {
+        "coupled": [
+          29.02,
+          28.66,
+          29.12
+        ],
+        "blind": [
+          24.34,
+          25.4,
+          25.86
+        ]
+      },
+      "pop-identical": {
+        "coupled": 29.64,
+        "blind": 25.6
+      },
+      "pop-nomemory": {
+        "coupled": 31.76,
+        "blind": 26.68
+      },
+      "pop-wake": {
+        "coupled": 4.76
+      },
+      "pop-jitter": {
+        "coupled": 22.22
+      },
+      "pop-personas": {
+        "coupled": 25.22
+      },
+      "pop-independent": {
+        "coupled": 19.62
+      },
+      "pace10_at_time": {
+        "coupled": 1.44,
+        "blind": 1.46
+      },
+      "none_at_time": {
+        "coupled": 1.28,
+        "blind": 1.22
+      },
+      "pace25_at_time": {
+        "coupled": 1.92,
+        "blind": 1.44
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "run_id": "crowd-qwen3.5-4b-board-large-sampled",
+  "model": "local:",
+  "measure": "sample",
+  "c": "13:00",
+  "cells": {
+    "n640-f100": {
+      "calls": 5,
+      "parsed": 5,
+      "exact": 0.0,
+      "within30": 0.0
+    }
+  }
+}

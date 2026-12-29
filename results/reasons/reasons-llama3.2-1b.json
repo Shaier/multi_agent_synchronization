@@ -1,0 +1,19 @@
+{
+  "run_id": "reasons-llama3.2-1b",
+  "model": "local:Llama-3.2-1B-Instruct-Q8_0",
+  "summary": {
+    "plain": {
+      "replies": 982,
+      "at_others_time": 0.9338085539714868,
+      "at_own_time": 0.7525458248472505,
+      "at_neither": 0.04786150712830957
+    },
+    "reason": {
+      "replies": 930,
+      "at_others_time": 0.9494623655913978,
+      "at_own_time": 0.8311827956989247,
+      "at_neither": 0.03333333333333333
+    },
+    "reason_written": 0.996
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "reasons-qwen4-35b-a3b",
+  "model": "local:Qwen4-35B-A3B-UD-Q6_K",
+  "summary": {
+    "plain": {
+      "replies": 1000,
+      "at_others_time": 0.748,
+      "at_own_time": 0.514,
+      "at_neither": 0.216
+    },
+    "reason": {
+      "replies": 1000,
+      "at_others_time": 0.713,
+      "at_own_time": 0.514,
+      "at_neither": 0.263
+    },
+    "reason_written": 1.0
+  }
+}

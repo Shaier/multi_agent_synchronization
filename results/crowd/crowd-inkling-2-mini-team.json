@@ -1,0 +1,38 @@
+{
+  "run_id": "crowd-inkling-2-mini-team",
+  "model": "local:Inkling-2-Mini-UD-Q8_K_XL",
+  "measure": "logprob",
+  "c": "13:00",
+  "cells": {
+    "n80-f0": {
+      "boards": 20,
+      "p_c": 0.0556766,
+      "p_c_median": 0.038355
+    },
+    "n80-f10": {
+      "boards": 20,
+      "p_c": 0.0394283,
+      "p_c_median": 0.0327825
+    },
+    "n80-f25": {
+      "boards": 20,
+      "p_c": 0.08203425,
+      "p_c_median": 0.0673155
+    },
+    "n80-f50": {
+      "boards": 20,
+      "p_c": 0.09143545,
+      "p_c_median": 0.080378
+    },
+    "n80-f75": {
+      "boards": 20,
+      "p_c": 0.177102,
+      "p_c_median": 0.155459
+    },
+    "n80-f100": {
+      "boards": 20,
+      "p_c": 0.31277810000000006,
+      "p_c_median": 0.2884375
+    }
+  }
+}

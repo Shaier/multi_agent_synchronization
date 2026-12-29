@@ -1,0 +1,23 @@
+{
+  "run_id": "smoke-tools2-mistral-7b",
+  "condition": "coupled",
+  "last_days": 10,
+  "summary": {
+    "r": NaN,
+    "share_near_mode": NaN,
+    "clusters": 0.0
+  },
+  "daily": [
+    {
+      "day": 1,
+      "n": 0,
+      "r": NaN,
+      "circ_sd_min": NaN,
+      "share_near_mode": NaN,
+      "share_same_minute": NaN,
+      "clusters": 0,
+      "mean_time": null,
+      "drift_min": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "smoke-pop-sonnet56",
+  "condition": "coupled",
+  "last_days": 10,
+  "summary": {
+    "r": 0.849202181526579,
+    "share_near_mode": 0.5,
+    "clusters": 2.0
+  },
+  "daily": [
+    {
+      "day": 1,
+      "n": 2,
+      "r": 0.849202181526579,
+      "circ_sd_min": 131.03903485371538,
+      "share_near_mode": 0.5,
+      "share_same_minute": 0.5,
+      "clusters": 2,
+      "mean_time": 952.4999999999999,
+      "drift_min": null
+    }
+  ]
+}

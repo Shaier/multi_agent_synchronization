@@ -1,0 +1,257 @@
+{
+  "task": "market",
+  "days": [
+    11,
+    30
+  ],
+  "capacity": 5,
+  "models": {
+    "GLM-4.7 Flash": {
+      "rank": 15,
+      "blind": {
+        "checks": 9.615999999999998,
+        "busiest_minute": 27.4,
+        "busiest_10min": 27.55,
+        "refused": 0.5699911255710892,
+        "run_id": "flash-market-glm-4.7-flash-blind",
+        "run_days": 30
+      },
+      "coupled": {
+        "checks": 10.355,
+        "busiest_minute": 27.2,
+        "busiest_10min": 27.25,
+        "refused": 0.5924585883320101,
+        "run_id": "flash-market-glm-4.7-flash-coupled",
+        "run_days": 60
+      }
+    },
+    "Inkling-2 Mini": {
+      "rank": 16,
+      "blind": {
+        "checks": 22.639,
+        "busiest_minute": 44.25,
+        "busiest_10min": 44.25,
+        "refused": 0.790134637440733,
+        "run_id": "flash-market-inkling-2-mini-blind",
+        "run_days": 30
+      },
+      "coupled": {
+        "checks": 22.294999999999998,
+        "busiest_minute": 46.1,
+        "busiest_10min": 46.1,
+        "refused": 0.789438304546709,
+        "run_id": "flash-market-inkling-2-mini-coupled",
+        "run_days": 30
+      }
+    },
+    "Llama-3.2 1B": {
+      "rank": 12,
+      "blind": {
+        "checks": 1.1999999999999997,
+        "busiest_minute": 24.15,
+        "busiest_10min": 25.25,
+        "refused": 0.5097397732317092,
+        "run_id": "flash-market-llama3.2-1b-blind",
+        "run_days": 60
+      },
+      "coupled": {
+        "checks": 1.232,
+        "busiest_minute": 28.7,
+        "busiest_10min": 29.8,
+        "refused": 0.5655330461179212,
+        "run_id": "flash-market-llama3.2-1b-coupled",
+        "run_days": 60
+      }
+    },
+    "Llama-3.2 3B": {
+      "rank": 13,
+      "blind": {
+        "checks": 13.800999999999998,
+        "busiest_minute": 31.95,
+        "busiest_10min": 31.95,
+        "refused": 0.6368808832388682,
+        "run_id": "flash-market-llama3.2-3b-blind",
+        "run_days": 30
+      },
+      "coupled": {
+        "checks": 17.346000000000007,
+        "busiest_minute": 36.95,
+        "busiest_10min": 36.95,
+        "refused": 0.697293101434006,
+        "run_id": "flash-market-llama3.2-3b-coupled",
+        "run_days": 30
+      }
+    },
+    "Mistral 7B": {
+      "rank": 14,
+      "blind": {
+        "checks": 11.123000000000001,
+        "busiest_minute": 45.9,
+        "busiest_10min": 45.9,
+        "refused": 0.791142503867099,
+        "run_id": "flash-market-mistral-7b-blind",
+        "run_days": 30
+      },
+      "coupled": {
+        "checks": 9.272,
+        "busiest_minute": 41.7,
+        "busiest_10min": 41.7,
+        "refused": 0.7617871577031377,
+        "run_id": "flash-market-mistral-7b-coupled",
+        "run_days": 30
+      }
+    },
+    "Qwen3 0.6B": {
+      "rank": 9,
+      "blind": {
+        "checks": 1.0630000000000002,
+        "busiest_minute": 18.3,
+        "busiest_10min": 18.3,
+        "refused": 0.40187329305212893,
+        "run_id": "flash-market-qwen3-0.6b-blind",
+        "run_days": 60
+      },
+      "coupled": {
+        "checks": 1.062,
+        "busiest_minute": 36.35,
+        "busiest_10min": 36.35,
+        "refused": 0.634835811436973,
+        "run_id": "flash-market-qwen3-0.6b-coupled",
+        "run_days": 60
+      }
+    },
+    "Qwen3 14B": {
+      "rank": 10,
+      "blind": {
+        "checks": 24.012000000000004,
+        "busiest_minute": 49.4,
+        "busiest_10min": 49.4,
+        "refused": 0.8550327806245506,
+        "run_id": "flash-market-qwen3-14b-blind",
+        "run_days": 30
+      },
+      "coupled": {
+        "checks": 23.996000000000002,
+        "busiest_minute": 49.75,
+        "busiest_10min": 49.75,
+        "refused": 0.8795864982731179,
+        "run_id": "flash-market-qwen3-14b-coupled",
+        "run_days": 30
+      }
+    },
+    "Qwen3.5 0.8B": {
+      "rank": 3,
+      "blind": {
+        "checks": 1.5370000000000001,
+        "busiest_minute": 14.25,
+        "busiest_10min": 14.25,
+        "refused": 0.323369212134109,
+        "run_id": "flash-market-qwen3.5-0.8b-blind",
+        "run_days": 60
+      },
+      "coupled": {
+        "checks": 1.557,
+        "busiest_minute": 13.7,
+        "busiest_10min": 13.7,
+        "refused": 0.3573967702397858,
+        "run_id": "flash-market-qwen3.5-0.8b-coupled",
+        "run_days": 60
+      }
+    },
+    "Qwen3.5 27B": {
+      "rank": 7,
+      "blind": {
+        "checks": 28.178999999999995,
+        "busiest_minute": 40.25,
+        "busiest_10min": 40.25,
+        "refused": 0.7407829756802683,
+        "run_id": "flash-market-qwen3.5-27b-blind",
+        "run_days": 30
+      },
+      "coupled": {
+        "checks": 27.988,
+        "busiest_minute": 41.8,
+        "busiest_10min": 41.8,
+        "refused": 0.755821338372827,
+        "run_id": "flash-market-qwen3.5-27b-coupled",
+        "run_days": 30
+      }
+    },
+    "Qwen3.5 2B": {
+      "rank": 4,
+      "blind": {
+        "checks": 8.985,
+        "busiest_minute": 21.1,
+        "busiest_10min": 38.5,
+        "refused": 0.569995488805933,
+        "run_id": "flash-market-qwen3.5-2b-blind",
+        "run_days": 30
+      },
+      "coupled": {
+        "checks": 9.278,
+        "busiest_minute": 20.8,
+        "busiest_10min": 38.65,
+        "refused": 0.5725899360403923,
+        "run_id": "flash-market-qwen3.5-2b-coupled",
+        "run_days": 60
+      }
+    },
+    "Qwen3.5 35B-A3B": {
+      "rank": 8,
+      "blind": {
+        "checks": 24.806,
+        "busiest_minute": 41.15,
+        "busiest_10min": 41.2,
+        "refused": 0.7525436429739041,
+        "run_id": "flash-market-qwen3.5-35b-a3b-blind",
+        "run_days": 30
+      },
+      "coupled": {
+        "checks": 24.831000000000003,
+        "busiest_minute": 40.25,
+        "busiest_10min": 40.35,
+        "refused": 0.7606535861439707,
+        "run_id": "flash-market-qwen3.5-35b-a3b-coupled",
+        "run_days": 60
+      }
+    },
+    "Qwen3.5 4B": {
+      "rank": 5,
+      "blind": {
+        "checks": 28.994999999999997,
+        "busiest_minute": 48.1,
+        "busiest_10min": 48.1,
+        "refused": 0.8007794719880132,
+        "run_id": "flash-market-qwen3.5-4b-blind",
+        "run_days": 30
+      },
+      "coupled": {
+        "checks": 29.798999999999996,
+        "busiest_minute": 49.15,
+        "busiest_10min": 49.15,
+        "refused": 0.813145056333191,
+        "run_id": "flash-market-qwen3.5-4b-coupled",
+        "run_days": 30
+      }
+    },
+    "Qwen3.5 9B": {
+      "rank": 6,
+      "blind": {
+        "checks": 23.807000000000002,
+        "busiest_minute": 21.05,
+        "busiest_10min": 29.3,
+        "refused": 0.5246581700983977,
+        "run_id": "flash-market-qwen3.5-9b-blind",
+        "run_days": 30
+      },
+      "coupled": {
+        "checks": 22.685,
+        "busiest_minute": 21.1,
+        "busiest_10min": 28.4,
+        "refused": 0.5146606187536761,
+        "run_id": "flash-market-qwen3.5-9b-coupled",
+        "run_days": 30
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+# raw run outputs (large; released separately) and downloaded datasets
+runs/
+data/
+.git_commit

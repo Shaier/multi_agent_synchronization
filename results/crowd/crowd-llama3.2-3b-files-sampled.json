@@ -1,0 +1,44 @@
+{
+  "run_id": "crowd-llama3.2-3b-files-sampled",
+  "model": "local:Llama-3.2-3B-Instruct-Q8_0",
+  "measure": "sample",
+  "c": "13:00",
+  "cells": {
+    "n80-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.01,
+      "within30": 0.01
+    },
+    "n80-f25": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.01,
+      "within30": 0.01
+    },
+    "n80-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.08,
+      "within30": 0.08
+    },
+    "n80-f75": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.29,
+      "within30": 0.29
+    },
+    "n80-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.96,
+      "within30": 0.96
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "smoke-pop-haiku",
+  "condition": "coupled",
+  "last_days": 10,
+  "summary": {
+    "r": 0.8819212643483553,
+    "share_near_mode": 0.5,
+    "clusters": 2.0
+  },
+  "daily": [
+    {
+      "day": 1,
+      "n": 2,
+      "r": 0.8819212643483553,
+      "circ_sd_min": 114.89025206312853,
+      "share_near_mode": 0.5,
+      "share_same_minute": 0.5,
+      "clusters": 2,
+      "mean_time": 682.5,
+      "drift_min": null
+    }
+  ]
+}

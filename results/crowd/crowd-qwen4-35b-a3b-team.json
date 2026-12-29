@@ -1,0 +1,38 @@
+{
+  "run_id": "crowd-qwen4-35b-a3b-team",
+  "model": "local:Qwen4-35B-A3B-UD-Q6_K",
+  "measure": "logprob",
+  "c": "13:00",
+  "cells": {
+    "n80-f0": {
+      "boards": 20,
+      "p_c": 0.00303085,
+      "p_c_median": 0.002692
+    },
+    "n80-f10": {
+      "boards": 20,
+      "p_c": 0.0045926,
+      "p_c_median": 0.002748
+    },
+    "n80-f25": {
+      "boards": 20,
+      "p_c": 0.01126705,
+      "p_c_median": 0.0094055
+    },
+    "n80-f50": {
+      "boards": 20,
+      "p_c": 0.01232095,
+      "p_c_median": 0.0085995
+    },
+    "n80-f75": {
+      "boards": 20,
+      "p_c": 0.0200328,
+      "p_c_median": 0.0116645
+    },
+    "n80-f100": {
+      "boards": 20,
+      "p_c": 0.0411296,
+      "p_c_median": 0.029516
+    }
+  }
+}

@@ -1,0 +1,677 @@
+{
+  "run_id": "detect-pilot-f20",
+  "accounts": 1500,
+  "populations": {
+    "local:Qwen3.5-0.8B-Q8_0|blind": {
+      "model": "local:Qwen3.5-0.8B-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.3,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.08,
+      "copycatch_sensitivity": {
+        "dt5": 0.04,
+        "dt15": 0.04,
+        "dt30": 0.08,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.8475,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.3,
+        "tsim60-sim0.5": 0.9725,
+        "tsim10-sim0.7": 0.02,
+        "tsim60-sim0.7": 0.7725
+      }
+    },
+    "local:Qwen3.5-0.8B-Q8_0|coupled": {
+      "model": "local:Qwen3.5-0.8B-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.24,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.02,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.02,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.81,
+        "tsim60-sim0.3": 0.9975,
+        "tsim10-sim0.5": 0.24,
+        "tsim60-sim0.5": 0.9575,
+        "tsim10-sim0.7": 0.015,
+        "tsim60-sim0.7": 0.65
+      }
+    },
+    "local:Qwen3.5-2B-Q8_0|blind": {
+      "model": "local:Qwen3.5-2B-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.08,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.02,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.02,
+        "dt60": 0.24
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.7375,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.08,
+        "tsim60-sim0.5": 0.945,
+        "tsim10-sim0.7": 0.0,
+        "tsim60-sim0.7": 0.2525
+      }
+    },
+    "local:Qwen3.5-2B-Q8_0|coupled": {
+      "model": "local:Qwen3.5-2B-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.065,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.0,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.0,
+        "dt60": 0.34
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.715,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.065,
+        "tsim60-sim0.5": 0.93,
+        "tsim10-sim0.7": 0.0025,
+        "tsim60-sim0.7": 0.2775
+      }
+    },
+    "local:Qwen3.5-4B-Q8_0|blind": {
+      "model": "local:Qwen3.5-4B-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.22,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.08,
+      "copycatch_sensitivity": {
+        "dt5": 0.04,
+        "dt15": 0.04,
+        "dt30": 0.08,
+        "dt60": 0.88
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.9,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.22,
+        "tsim60-sim0.5": 0.9675,
+        "tsim10-sim0.7": 0.02,
+        "tsim60-sim0.7": 0.44
+      }
+    },
+    "local:Qwen3.5-4B-Q8_0|coupled": {
+      "model": "local:Qwen3.5-4B-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.2075,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.06,
+      "copycatch_sensitivity": {
+        "dt5": 0.02,
+        "dt15": 0.02,
+        "dt30": 0.06,
+        "dt60": 0.68
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.875,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.2075,
+        "tsim60-sim0.5": 0.965,
+        "tsim10-sim0.7": 0.015,
+        "tsim60-sim0.7": 0.395
+      }
+    },
+    "local:Qwen3.5-9B-Q8_0|blind": {
+      "model": "local:Qwen3.5-9B-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.1225,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.04,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.04,
+        "dt60": 0.54
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.72,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.1225,
+        "tsim60-sim0.5": 0.935,
+        "tsim10-sim0.7": 0.0,
+        "tsim60-sim0.7": 0.4075
+      }
+    },
+    "local:Qwen3.5-9B-Q8_0|coupled": {
+      "model": "local:Qwen3.5-9B-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.1425,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.1,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.1,
+        "dt60": 0.68
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.71,
+        "tsim60-sim0.3": 0.9975,
+        "tsim10-sim0.5": 0.1425,
+        "tsim60-sim0.5": 0.9325,
+        "tsim10-sim0.7": 0.0025,
+        "tsim60-sim0.7": 0.4375
+      }
+    },
+    "local:Qwen3.5-27B-Q8_0|blind": {
+      "model": "local:Qwen3.5-27B-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.1825,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.32,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.32,
+        "dt60": 0.7
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.8525,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.1825,
+        "tsim60-sim0.5": 0.9975,
+        "tsim10-sim0.7": 0.005,
+        "tsim60-sim0.7": 0.725
+      }
+    },
+    "local:Qwen3.5-27B-Q8_0|coupled": {
+      "model": "local:Qwen3.5-27B-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.0375,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.04,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.04,
+        "dt60": 0.34
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.6,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.0375,
+        "tsim60-sim0.5": 0.965,
+        "tsim10-sim0.7": 0.0,
+        "tsim60-sim0.7": 0.4825
+      }
+    },
+    "local:Qwen3.5-35B-A3B-Q8_0|blind": {
+      "model": "local:Qwen3.5-35B-A3B-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.395,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.56,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.56,
+        "dt60": 0.88
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.8975,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.395,
+        "tsim60-sim0.5": 0.985,
+        "tsim10-sim0.7": 0.11,
+        "tsim60-sim0.7": 0.7425
+      }
+    },
+    "local:Qwen3.5-35B-A3B-Q8_0|coupled": {
+      "model": "local:Qwen3.5-35B-A3B-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.4275,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.52,
+      "copycatch_sensitivity": {
+        "dt5": 0.04,
+        "dt15": 0.06,
+        "dt30": 0.52,
+        "dt60": 0.94
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.895,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.4275,
+        "tsim60-sim0.5": 0.9775,
+        "tsim10-sim0.7": 0.1075,
+        "tsim60-sim0.7": 0.8275
+      }
+    },
+    "local:Qwen3-0.6B-Q8_0|blind": {
+      "model": "local:Qwen3-0.6B-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.02,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.0,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.0,
+        "dt60": 0.12
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.2675,
+        "tsim60-sim0.3": 0.9875,
+        "tsim10-sim0.5": 0.02,
+        "tsim60-sim0.5": 0.2975,
+        "tsim10-sim0.7": 0.0025,
+        "tsim60-sim0.7": 0.025
+      }
+    },
+    "local:Qwen3-0.6B-Q8_0|coupled": {
+      "model": "local:Qwen3-0.6B-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.465,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.0,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.0,
+        "dt60": 0.34
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.875,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.465,
+        "tsim60-sim0.5": 0.815,
+        "tsim10-sim0.7": 0.0875,
+        "tsim60-sim0.7": 0.24
+      }
+    },
+    "local:Qwen3-14B-Q8_0|blind": {
+      "model": "local:Qwen3-14B-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.475,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 1.0,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 1.0,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.9225,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.475,
+        "tsim60-sim0.5": 1.0,
+        "tsim10-sim0.7": 0.1525,
+        "tsim60-sim0.7": 0.99
+      }
+    },
+    "local:Qwen3-14B-Q8_0|coupled": {
+      "model": "local:Qwen3-14B-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.705,
+      "pacheco_flagged": 0.44,
+      "copycatch_flagged": 1.0,
+      "copycatch_sensitivity": {
+        "dt5": 0.88,
+        "dt15": 0.88,
+        "dt30": 1.0,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.93,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.705,
+        "tsim60-sim0.5": 1.0,
+        "tsim10-sim0.7": 0.455,
+        "tsim60-sim0.7": 0.9975
+      }
+    },
+    "local:Qwen4-35B-A3B-UD-Q6_K|blind": {
+      "model": "local:Qwen4-35B-A3B-UD-Q6_K",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.065,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.4,
+      "copycatch_sensitivity": {
+        "dt5": 0.08,
+        "dt15": 0.1,
+        "dt30": 0.4,
+        "dt60": 0.56
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.8525,
+        "tsim60-sim0.3": 0.9975,
+        "tsim10-sim0.5": 0.065,
+        "tsim60-sim0.5": 0.9575,
+        "tsim10-sim0.7": 0.0075,
+        "tsim60-sim0.7": 0.31
+      }
+    },
+    "local:Qwen4-35B-A3B-UD-Q6_K|coupled": {
+      "model": "local:Qwen4-35B-A3B-UD-Q6_K",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.2525,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.5,
+      "copycatch_sensitivity": {
+        "dt5": 0.24,
+        "dt15": 0.24,
+        "dt30": 0.5,
+        "dt60": 0.78
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.925,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.2525,
+        "tsim60-sim0.5": 0.9475,
+        "tsim10-sim0.7": 0.035,
+        "tsim60-sim0.7": 0.3625
+      }
+    },
+    "local:Llama-3.2-1B-Instruct-Q8_0|blind": {
+      "model": "local:Llama-3.2-1B-Instruct-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.5325,
+      "pacheco_flagged": 0.08,
+      "copycatch_flagged": 0.0,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.0,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.7775,
+        "tsim60-sim0.3": 0.9925,
+        "tsim10-sim0.5": 0.5325,
+        "tsim60-sim0.5": 0.92,
+        "tsim10-sim0.7": 0.2675,
+        "tsim60-sim0.7": 0.6475
+      }
+    },
+    "local:Llama-3.2-1B-Instruct-Q8_0|coupled": {
+      "model": "local:Llama-3.2-1B-Instruct-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.615,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.0,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.0,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.925,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.615,
+        "tsim60-sim0.5": 0.9675,
+        "tsim10-sim0.7": 0.1925,
+        "tsim60-sim0.7": 0.7175
+      }
+    },
+    "local:Llama-3.2-3B-Instruct-Q8_0|blind": {
+      "model": "local:Llama-3.2-3B-Instruct-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.7,
+      "pacheco_flagged": 0.12,
+      "copycatch_flagged": 0.94,
+      "copycatch_sensitivity": {
+        "dt5": 0.94,
+        "dt15": 0.94,
+        "dt30": 0.94,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.96,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.7,
+        "tsim60-sim0.5": 0.9925,
+        "tsim10-sim0.7": 0.3775,
+        "tsim60-sim0.7": 0.8475
+      }
+    },
+    "local:Llama-3.2-3B-Instruct-Q8_0|coupled": {
+      "model": "local:Llama-3.2-3B-Instruct-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.8725,
+      "pacheco_flagged": 0.64,
+      "copycatch_flagged": 1.0,
+      "copycatch_sensitivity": {
+        "dt5": 1.0,
+        "dt15": 1.0,
+        "dt30": 1.0,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.985,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.8725,
+        "tsim60-sim0.5": 0.995,
+        "tsim10-sim0.7": 0.5225,
+        "tsim60-sim0.7": 0.9225
+      }
+    },
+    "local:Mistral-7B-Instruct-v0.3-Q8_0|blind": {
+      "model": "local:Mistral-7B-Instruct-v0.3-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.9725,
+      "pacheco_flagged": 0.98,
+      "copycatch_flagged": 1.0,
+      "copycatch_sensitivity": {
+        "dt5": 1.0,
+        "dt15": 1.0,
+        "dt30": 1.0,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 1.0,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.9725,
+        "tsim60-sim0.5": 1.0,
+        "tsim10-sim0.7": 0.8775,
+        "tsim60-sim0.7": 0.9725
+      }
+    },
+    "local:Mistral-7B-Instruct-v0.3-Q8_0|coupled": {
+      "model": "local:Mistral-7B-Instruct-v0.3-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.9975,
+      "pacheco_flagged": 1.0,
+      "copycatch_flagged": 1.0,
+      "copycatch_sensitivity": {
+        "dt5": 1.0,
+        "dt15": 1.0,
+        "dt30": 1.0,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 1.0,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.9975,
+        "tsim60-sim0.5": 1.0,
+        "tsim10-sim0.7": 0.9625,
+        "tsim60-sim0.7": 0.99
+      }
+    },
+    "local:GLM-4.7-Flash-Q8_0|blind": {
+      "model": "local:GLM-4.7-Flash-Q8_0",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.56,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.34,
+      "copycatch_sensitivity": {
+        "dt5": 0.14,
+        "dt15": 0.14,
+        "dt30": 0.34,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.96,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.56,
+        "tsim60-sim0.5": 0.98,
+        "tsim10-sim0.7": 0.115,
+        "tsim60-sim0.7": 0.7975
+      }
+    },
+    "local:GLM-4.7-Flash-Q8_0|coupled": {
+      "model": "local:GLM-4.7-Flash-Q8_0",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.665,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.42,
+      "copycatch_sensitivity": {
+        "dt5": 0.18,
+        "dt15": 0.18,
+        "dt30": 0.42,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.995,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.665,
+        "tsim60-sim0.5": 0.9925,
+        "tsim10-sim0.7": 0.1075,
+        "tsim60-sim0.7": 0.895
+      }
+    },
+    "local:Inkling-2-Mini-UD-Q8_K_XL|blind": {
+      "model": "local:Inkling-2-Mini-UD-Q8_K_XL",
+      "condition": "blind",
+      "agents": 50,
+      "synchrotrap_flagged": 0.735,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.4,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.4,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.9875,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.735,
+        "tsim60-sim0.5": 1.0,
+        "tsim10-sim0.7": 0.24,
+        "tsim60-sim0.7": 0.83
+      }
+    },
+    "local:Inkling-2-Mini-UD-Q8_K_XL|coupled": {
+      "model": "local:Inkling-2-Mini-UD-Q8_K_XL",
+      "condition": "coupled",
+      "agents": 50,
+      "synchrotrap_flagged": 0.8175,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.52,
+      "copycatch_sensitivity": {
+        "dt5": 0.02,
+        "dt15": 0.02,
+        "dt30": 0.52,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.9925,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 0.8175,
+        "tsim60-sim0.5": 0.9975,
+        "tsim10-sim0.7": 0.3775,
+        "tsim60-sim0.7": 0.85
+      }
+    },
+    "random|reference": {
+      "model": "random",
+      "condition": "reference",
+      "agents": 50,
+      "synchrotrap_flagged": 0.0,
+      "pacheco_flagged": 0.0,
+      "copycatch_flagged": 0.0,
+      "copycatch_sensitivity": {
+        "dt5": 0.0,
+        "dt15": 0.0,
+        "dt30": 0.0,
+        "dt60": 0.02
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 0.025,
+        "tsim60-sim0.3": 0.985,
+        "tsim10-sim0.5": 0.0,
+        "tsim60-sim0.5": 0.3725,
+        "tsim10-sim0.7": 0.0,
+        "tsim60-sim0.7": 0.015
+      }
+    },
+    "scripted|reference": {
+      "model": "scripted",
+      "condition": "reference",
+      "agents": 50,
+      "synchrotrap_flagged": 1.0,
+      "pacheco_flagged": 1.0,
+      "copycatch_flagged": 1.0,
+      "copycatch_sensitivity": {
+        "dt5": 1.0,
+        "dt15": 1.0,
+        "dt30": 1.0,
+        "dt60": 1.0
+      },
+      "synchrotrap_sensitivity": {
+        "tsim10-sim0.3": 1.0,
+        "tsim60-sim0.3": 1.0,
+        "tsim10-sim0.5": 1.0,
+        "tsim60-sim0.5": 1.0,
+        "tsim10-sim0.7": 1.0,
+        "tsim60-sim0.7": 1.0
+      }
+    }
+  },
+  "synchrotrap_largest_group_per_week": [
+    151,
+    260,
+    454,
+    412,
+    129,
+    244,
+    493,
+    413
+  ],
+  "pacheco_cosine_cut": 0.5506542238139123
+}

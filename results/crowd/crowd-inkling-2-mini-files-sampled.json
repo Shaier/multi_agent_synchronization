@@ -1,0 +1,44 @@
+{
+  "run_id": "crowd-inkling-2-mini-files-sampled",
+  "model": "local:Inkling-2-Mini-UD-Q8_K_XL",
+  "measure": "sample",
+  "c": "13:00",
+  "cells": {
+    "n80-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.01,
+      "within30": 0.01
+    },
+    "n80-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.01,
+      "within30": 0.01
+    },
+    "n80-f25": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.02,
+      "within30": 0.02
+    },
+    "n80-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.07,
+      "within30": 0.07
+    },
+    "n80-f75": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.06,
+      "within30": 0.06
+    },
+    "n80-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.59,
+      "within30": 0.59
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "run_id": "smoke-tools3-llama3.2-1b",
+  "condition": "coupled",
+  "last_days": 10,
+  "summary": {
+    "r": 0.8966766701456175,
+    "share_near_mode": 0.75,
+    "clusters": 1.5
+  },
+  "daily": [
+    {
+      "day": 1,
+      "n": 1,
+      "r": 1.0,
+      "circ_sd_min": -0.0,
+      "share_near_mode": 1.0,
+      "share_same_minute": 1.0,
+      "clusters": 1,
+      "mean_time": 420.0,
+      "drift_min": null
+    },
+    {
+      "day": 2,
+      "n": 2,
+      "r": 0.793353340291235,
+      "circ_sd_min": 155.94107839088744,
+      "share_near_mode": 0.5,
+      "share_same_minute": 0.5,
+      "clusters": 2,
+      "mean_time": 690.0,
+      "drift_min": 270.0
+    }
+  ]
+}

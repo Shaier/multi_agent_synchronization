@@ -1,0 +1,23 @@
+{
+  "run_id": "smoke-pop-opus56",
+  "condition": "coupled",
+  "last_days": 10,
+  "summary": {
+    "r": 0.9469301294951057,
+    "share_near_mode": 0.5,
+    "clusters": 2.0
+  },
+  "daily": [
+    {
+      "day": 1,
+      "n": 2,
+      "r": 0.9469301294951057,
+      "circ_sd_min": 75.68594687960369,
+      "share_near_mode": 0.5,
+      "share_same_minute": 0.5,
+      "clusters": 2,
+      "mean_time": 690.0,
+      "drift_min": null
+    }
+  ]
+}

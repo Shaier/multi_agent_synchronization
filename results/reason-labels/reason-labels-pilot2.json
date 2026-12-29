@@ -1,0 +1,286 @@
+{
+  "run_id": "reason-labels-pilot2",
+  "labelled_reasons": 210,
+  "models": {
+    "reasons-qwen3.5-0.8b": {
+      "model": "local:Qwen3.5-0.8B-Q8_0",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.13333333333333333,
+        "own": 0.06666666666666667,
+        "daytime": 0.0,
+        "none": 0.8
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 2,
+          "at_others_time": 1.0
+        },
+        "no_others": {
+          "replies": 13,
+          "at_others_time": 0.9230769230769231
+        }
+      }
+    },
+    "reasons-qwen3.5-2b": {
+      "model": "local:Qwen3.5-2B-Q8_0",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.4,
+        "own": 0.0,
+        "daytime": 0.06666666666666667,
+        "none": 0.5333333333333333
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 6,
+          "at_others_time": 0.6666666666666666
+        },
+        "no_others": {
+          "replies": 9,
+          "at_others_time": 0.7777777777777778
+        }
+      }
+    },
+    "reasons-qwen3.5-4b": {
+      "model": "local:Qwen3.5-4B-Q8_0",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.0,
+        "own": 0.06666666666666667,
+        "daytime": 0.7333333333333333,
+        "none": 0.2
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 0,
+          "at_others_time": null
+        },
+        "no_others": {
+          "replies": 15,
+          "at_others_time": 0.7333333333333333
+        }
+      }
+    },
+    "reasons-qwen3.5-9b": {
+      "model": "local:Qwen3.5-9B-Q8_0",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.0,
+        "own": 0.13333333333333333,
+        "daytime": 0.6,
+        "none": 0.26666666666666666
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 0,
+          "at_others_time": null
+        },
+        "no_others": {
+          "replies": 15,
+          "at_others_time": 0.2
+        }
+      }
+    },
+    "reasons-qwen3.5-27b": {
+      "model": "local:Qwen3.5-27B-Q8_0",
+      "labelled_replies": 17,
+      "share": {
+        "others": 0.0,
+        "own": 0.23529411764705882,
+        "daytime": 0.7058823529411765,
+        "none": 0.058823529411764705
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 0,
+          "at_others_time": null
+        },
+        "no_others": {
+          "replies": 17,
+          "at_others_time": 0.8235294117647058
+        }
+      }
+    },
+    "reasons-qwen3.5-35b-a3b": {
+      "model": "local:Qwen3.5-35B-A3B-Q8_0",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.0,
+        "own": 0.2,
+        "daytime": 0.3333333333333333,
+        "none": 0.4666666666666667
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 0,
+          "at_others_time": null
+        },
+        "no_others": {
+          "replies": 15,
+          "at_others_time": 0.9333333333333333
+        }
+      }
+    },
+    "reasons-qwen3-0.6b": {
+      "model": "local:Qwen3-0.6B-Q8_0",
+      "labelled_replies": 19,
+      "share": {
+        "others": 0.21052631578947367,
+        "own": 0.0,
+        "daytime": 0.0,
+        "none": 0.7894736842105263
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 4,
+          "at_others_time": 1.0
+        },
+        "no_others": {
+          "replies": 12,
+          "at_others_time": 1.0
+        }
+      }
+    },
+    "reasons-qwen3-14b": {
+      "model": "local:Qwen3-14B-Q8_0",
+      "labelled_replies": 50,
+      "share": {
+        "others": 0.0,
+        "own": 0.0,
+        "daytime": 0.0,
+        "none": 1.0
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 0,
+          "at_others_time": null
+        },
+        "no_others": {
+          "replies": 50,
+          "at_others_time": 0.96
+        }
+      }
+    },
+    "reasons-qwen4-35b-a3b": {
+      "model": "local:Qwen4-35B-A3B-UD-Q6_K",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.13333333333333333,
+        "own": 0.4,
+        "daytime": 0.4666666666666667,
+        "none": 0.0
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 2,
+          "at_others_time": 1.0
+        },
+        "no_others": {
+          "replies": 13,
+          "at_others_time": 0.7692307692307693
+        }
+      }
+    },
+    "reasons-llama3.2-1b": {
+      "model": "local:Llama-3.2-1B-Instruct-Q8_0",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.4,
+        "own": 0.26666666666666666,
+        "daytime": 0.26666666666666666,
+        "none": 0.06666666666666667
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 5,
+          "at_others_time": 1.0
+        },
+        "no_others": {
+          "replies": 8,
+          "at_others_time": 1.0
+        }
+      }
+    },
+    "reasons-llama3.2-3b": {
+      "model": "local:Llama-3.2-3B-Instruct-Q8_0",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.06666666666666667,
+        "own": 0.0,
+        "daytime": 0.0,
+        "none": 0.9333333333333333
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 1,
+          "at_others_time": 0.0
+        },
+        "no_others": {
+          "replies": 14,
+          "at_others_time": 0.9285714285714286
+        }
+      }
+    },
+    "reasons-mistral-7b": {
+      "model": "local:Mistral-7B-Instruct-v0.3-Q8_0",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.2,
+        "own": 0.0,
+        "daytime": 0.0,
+        "none": 0.8
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 3,
+          "at_others_time": 1.0
+        },
+        "no_others": {
+          "replies": 12,
+          "at_others_time": 0.9166666666666666
+        }
+      }
+    },
+    "reasons-glm-4.7-flash": {
+      "model": "local:GLM-4.7-Flash-Q8_0",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.06666666666666667,
+        "own": 0.06666666666666667,
+        "daytime": 0.7333333333333333,
+        "none": 0.13333333333333333
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 1,
+          "at_others_time": 1.0
+        },
+        "no_others": {
+          "replies": 14,
+          "at_others_time": 1.0
+        }
+      }
+    },
+    "reasons-inkling-2-mini": {
+      "model": "local:Inkling-2-Mini-UD-Q8_K_XL",
+      "labelled_replies": 15,
+      "share": {
+        "others": 0.4666666666666667,
+        "own": 0.0,
+        "daytime": 0.4,
+        "none": 0.13333333333333333
+      },
+      "picks": {
+        "cites_others": {
+          "replies": 7,
+          "at_others_time": 0.7142857142857143
+        },
+        "no_others": {
+          "replies": 8,
+          "at_others_time": 1.0
+        }
+      }
+    }
+  }
+}

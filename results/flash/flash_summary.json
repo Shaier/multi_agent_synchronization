@@ -1,0 +1,173 @@
+{
+  "last_days": 10,
+  "models": {
+    "GLM-4.7 Flash": {
+      "blind": {
+        "checks_per_agent": 4.984,
+        "median_gap_min": 120.0,
+        "most_at_one_minute": 27.3
+      },
+      "coupled": {
+        "checks_per_agent": 5.204000000000001,
+        "median_gap_min": 126.0,
+        "most_at_one_minute": 33.1
+      }
+    },
+    "Inkling-2 Mini": {
+      "blind": {
+        "checks_per_agent": 13.080000000000002,
+        "median_gap_min": 60.0,
+        "most_at_one_minute": 43.5
+      },
+      "coupled": {
+        "checks_per_agent": 12.813999999999998,
+        "median_gap_min": 60.0,
+        "most_at_one_minute": 41.1
+      }
+    },
+    "Llama-3.2 1B": {
+      "blind": {
+        "checks_per_agent": 1.5159999999999998,
+        "median_gap_min": 1222.4,
+        "most_at_one_minute": 12.1
+      },
+      "coupled": {
+        "checks_per_agent": 1.512,
+        "median_gap_min": 1188.2,
+        "most_at_one_minute": 12.6
+      }
+    },
+    "Llama-3.2 3B": {
+      "blind": {
+        "checks_per_agent": 2.542,
+        "median_gap_min": 261.0,
+        "most_at_one_minute": 20.0
+      },
+      "coupled": {
+        "checks_per_agent": 3.16,
+        "median_gap_min": 174.0,
+        "most_at_one_minute": 22.8
+      }
+    },
+    "Mistral 7B": {
+      "blind": {
+        "checks_per_agent": 3.742,
+        "median_gap_min": 219.0,
+        "most_at_one_minute": 30.2
+      },
+      "coupled": {
+        "checks_per_agent": 1.918,
+        "median_gap_min": 885.0,
+        "most_at_one_minute": 36.9
+      }
+    },
+    "Qwen3 0.6B": {
+      "blind": {
+        "checks_per_agent": 1.286,
+        "median_gap_min": 1399.9,
+        "most_at_one_minute": 36.9
+      },
+      "coupled": {
+        "checks_per_agent": 1.176,
+        "median_gap_min": 1392.0,
+        "most_at_one_minute": 45.7
+      }
+    },
+    "Qwen3 14B": {
+      "blind": {
+        "checks_per_agent": 12.388,
+        "median_gap_min": 117.0,
+        "most_at_one_minute": 46.9
+      },
+      "coupled": {
+        "checks_per_agent": 12.29,
+        "median_gap_min": 117.0,
+        "most_at_one_minute": 47.7
+      }
+    },
+    "Qwen3.5 0.8B": {
+      "blind": {
+        "checks_per_agent": 1.5799999999999998,
+        "median_gap_min": 1089.5,
+        "most_at_one_minute": 20.2
+      },
+      "coupled": {
+        "checks_per_agent": 1.5959999999999999,
+        "median_gap_min": 1108.5,
+        "most_at_one_minute": 21.7
+      }
+    },
+    "Qwen3.5 27B": {
+      "blind": {
+        "checks_per_agent": 9.452000000000002,
+        "median_gap_min": 88.5,
+        "most_at_one_minute": 31.9
+      },
+      "coupled": {
+        "checks_per_agent": 9.244,
+        "median_gap_min": 93.0,
+        "most_at_one_minute": 30.1
+      }
+    },
+    "Qwen3.5 2B": {
+      "blind": {
+        "checks_per_agent": 1.6920000000000002,
+        "median_gap_min": 1148.5,
+        "most_at_one_minute": 21.4
+      },
+      "coupled": {
+        "checks_per_agent": 1.5619999999999998,
+        "median_gap_min": 1254.5,
+        "most_at_one_minute": 24.0
+      }
+    },
+    "Qwen3.5 35B-A3B": {
+      "blind": {
+        "checks_per_agent": 10.222,
+        "median_gap_min": 76.5,
+        "most_at_one_minute": 37.0
+      },
+      "coupled": {
+        "checks_per_agent": 10.32,
+        "median_gap_min": 75.0,
+        "most_at_one_minute": 32.5
+      }
+    },
+    "Qwen3.5 4B": {
+      "blind": {
+        "checks_per_agent": 3.064,
+        "median_gap_min": 94.5,
+        "most_at_one_minute": 25.4
+      },
+      "coupled": {
+        "checks_per_agent": 3.276,
+        "median_gap_min": 138.0,
+        "most_at_one_minute": 29.6
+      }
+    },
+    "Qwen3.5 9B": {
+      "blind": {
+        "checks_per_agent": 2.12,
+        "median_gap_min": 726.0,
+        "most_at_one_minute": 30.5
+      },
+      "coupled": {
+        "checks_per_agent": 2.3979999999999997,
+        "median_gap_min": 178.5,
+        "most_at_one_minute": 24.4
+      }
+    },
+    "Qwen4 35B-A3B": {
+      "blind": {
+        "checks_per_agent": 3.104,
+        "median_gap_min": 151.5,
+        "most_at_one_minute": 8.7
+      },
+      "coupled": {
+        "checks_per_agent": 3.0319999999999996,
+        "median_gap_min": 142.5,
+        "most_at_one_minute": 9.2
+      }
+    }
+  }
+}

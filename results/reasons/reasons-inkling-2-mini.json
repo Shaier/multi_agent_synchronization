@@ -1,0 +1,19 @@
+{
+  "run_id": "reasons-inkling-2-mini",
+  "model": "local:Inkling-2-Mini-UD-Q8_K_XL",
+  "summary": {
+    "plain": {
+      "replies": 999,
+      "at_others_time": 0.8198198198198198,
+      "at_own_time": 0.6616616616616616,
+      "at_neither": 0.14614614614614616
+    },
+    "reason": {
+      "replies": 994,
+      "at_others_time": 0.7776659959758552,
+      "at_own_time": 0.5724346076458753,
+      "at_neither": 0.1841046277665996
+    },
+    "reason_written": 1.0
+  }
+}

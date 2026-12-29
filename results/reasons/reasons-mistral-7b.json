@@ -1,0 +1,19 @@
+{
+  "run_id": "reasons-mistral-7b",
+  "model": "local:Mistral-7B-Instruct-v0.3-Q8_0",
+  "summary": {
+    "plain": {
+      "replies": 1000,
+      "at_others_time": 0.913,
+      "at_own_time": 0.888,
+      "at_neither": 0.081
+    },
+    "reason": {
+      "replies": 1000,
+      "at_others_time": 0.794,
+      "at_own_time": 0.753,
+      "at_neither": 0.198
+    },
+    "reason_written": 1.0
+  }
+}

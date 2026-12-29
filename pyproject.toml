@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "firefly"
+version = "0.1.0"
+description = "The Firefly Effect: emergent timing synchronization in populations of LLM agents"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+interp = ["torch>=2.4", "transformers>=4.57", "accelerate"]
+data = ["pyarrow", "pandas"]  # the Moltbook analysis (firefly/experiments/moltbook.py)
+
+[tool.setuptools]
+packages = ["firefly", "firefly.backends", "firefly.experiments", "firefly.interp"]
+
+[tool.setuptools.package-data]
+firefly = ["prompts.json"]
+
+[tool.ruff]
+line-length = 120

@@ -1,0 +1,342 @@
+{
+  "run_id": "pop-pilot-qwen3-0.6b-f40-coupled",
+  "condition": "coupled",
+  "last_days": 10,
+  "summary": {
+    "r": 0.7406192567407205,
+    "share_near_mode": 0.6118900709219858,
+    "clusters": 3.9
+  },
+  "daily": [
+    {
+      "day": 1,
+      "n": 50,
+      "r": 0.6002834781620088,
+      "circ_sd_min": 231.54375560310376,
+      "share_near_mode": 0.18,
+      "share_same_minute": 0.04,
+      "clusters": 4,
+      "mean_time": 1113.1979363976786,
+      "drift_min": null
+    },
+    {
+      "day": 2,
+      "n": 50,
+      "r": 0.5351647243977342,
+      "circ_sd_min": 256.27155081370773,
+      "share_near_mode": 0.22,
+      "share_same_minute": 0.06,
+      "clusters": 6,
+      "mean_time": 1180.6137135799656,
+      "drift_min": 67.415777182287
+    },
+    {
+      "day": 3,
+      "n": 41,
+      "r": 0.633507368203044,
+      "circ_sd_min": 218.98291582400807,
+      "share_near_mode": 0.21951219512195122,
+      "share_same_minute": 0.0975609756097561,
+      "clusters": 4,
+      "mean_time": 1195.053053962062,
+      "drift_min": 14.439340382096361
+    },
+    {
+      "day": 4,
+      "n": 50,
+      "r": 0.6019106110255025,
+      "circ_sd_min": 230.92887910677658,
+      "share_near_mode": 0.36,
+      "share_same_minute": 0.28,
+      "clusters": 3,
+      "mean_time": 1352.924064877107,
+      "drift_min": 157.87101091504496
+    },
+    {
+      "day": 5,
+      "n": 50,
+      "r": 0.8211492024970056,
+      "circ_sd_min": 143.87533266819693,
+      "share_near_mode": 0.34,
+      "share_same_minute": 0.24,
+      "clusters": 5,
+      "mean_time": 1372.7321382916343,
+      "drift_min": 19.80807341452737
+    },
+    {
+      "day": 6,
+      "n": 50,
+      "r": 0.8443622145456027,
+      "circ_sd_min": 133.3104091340948,
+      "share_near_mode": 0.56,
+      "share_same_minute": 0.34,
+      "clusters": 4,
+      "mean_time": 1400.980942758283,
+      "drift_min": 28.248804466648608
+    },
+    {
+      "day": 7,
+      "n": 50,
+      "r": 0.9420310363272877,
+      "circ_sd_min": 79.20394659959642,
+      "share_near_mode": 0.66,
+      "share_same_minute": 0.36,
+      "clusters": 3,
+      "mean_time": 1397.4989908371788,
+      "drift_min": 3.481951921104155
+    },
+    {
+      "day": 8,
+      "n": 50,
+      "r": 0.83409062141726,
+      "circ_sd_min": 138.04862713247084,
+      "share_near_mode": 0.74,
+      "share_same_minute": 0.46,
+      "clusters": 3,
+      "mean_time": 1396.7513455957592,
+      "drift_min": 0.7476452414196046
+    },
+    {
+      "day": 9,
+      "n": 50,
+      "r": 0.8023474849129077,
+      "circ_sd_min": 152.096627167997,
+      "share_near_mode": 0.76,
+      "share_same_minute": 0.44,
+      "clusters": 4,
+      "mean_time": 1373.1446757916183,
+      "drift_min": 23.606669804140893
+    },
+    {
+      "day": 10,
+      "n": 49,
+      "r": 0.7265636171827572,
+      "circ_sd_min": 183.18290880365586,
+      "share_near_mode": 0.5714285714285714,
+      "share_same_minute": 0.3469387755102041,
+      "clusters": 3,
+      "mean_time": 1312.4070899185292,
+      "drift_min": 60.737585873089074
+    },
+    {
+      "day": 11,
+      "n": 50,
+      "r": 0.7060124694545231,
+      "circ_sd_min": 191.23333250001383,
+      "share_near_mode": 0.56,
+      "share_same_minute": 0.4,
+      "clusters": 3,
+      "mean_time": 1316.1189537180792,
+      "drift_min": 3.711863799549974
+    },
+    {
+      "day": 12,
+      "n": 50,
+      "r": 0.8864824733885031,
+      "circ_sd_min": 112.50716878355779,
+      "share_near_mode": 0.84,
+      "share_same_minute": 0.46,
+      "clusters": 4,
+      "mean_time": 1395.417815595209,
+      "drift_min": 79.29886187712987
+    },
+    {
+      "day": 13,
+      "n": 50,
+      "r": 0.7764679845731892,
+      "circ_sd_min": 163.0263362421209,
+      "share_near_mode": 0.66,
+      "share_same_minute": 0.44,
+      "clusters": 3,
+      "mean_time": 1347.0279219472409,
+      "drift_min": 48.389893647968165
+    },
+    {
+      "day": 14,
+      "n": 50,
+      "r": 0.9507201172534482,
+      "circ_sd_min": 72.86117613202228,
+      "share_near_mode": 0.94,
+      "share_same_minute": 0.54,
+      "clusters": 3,
+      "mean_time": 1425.9816584537234,
+      "drift_min": 78.95373650648253
+    },
+    {
+      "day": 15,
+      "n": 50,
+      "r": 0.9208169953564412,
+      "circ_sd_min": 93.09121733252141,
+      "share_near_mode": 0.94,
+      "share_same_minute": 0.82,
+      "clusters": 3,
+      "mean_time": 1426.7855177192257,
+      "drift_min": 0.8038592655022967
+    },
+    {
+      "day": 16,
+      "n": 49,
+      "r": 0.8904753258475244,
+      "circ_sd_min": 110.3891528790935,
+      "share_near_mode": 0.8367346938775511,
+      "share_same_minute": 0.6938775510204082,
+      "clusters": 2,
+      "mean_time": 1398.1557208871236,
+      "drift_min": 28.6297968321021
+    },
+    {
+      "day": 17,
+      "n": 50,
+      "r": 0.793209801496462,
+      "circ_sd_min": 156.0020126876387,
+      "share_near_mode": 0.76,
+      "share_same_minute": 0.62,
+      "clusters": 4,
+      "mean_time": 1372.6129965691268,
+      "drift_min": 25.542724317996772
+    },
+    {
+      "day": 18,
+      "n": 50,
+      "r": 0.6901684763329442,
+      "circ_sd_min": 197.36899445615268,
+      "share_near_mode": 0.7,
+      "share_same_minute": 0.6,
+      "clusters": 6,
+      "mean_time": 1377.6249192366508,
+      "drift_min": 5.011922667524004
+    },
+    {
+      "day": 19,
+      "n": 50,
+      "r": 0.7077274327560445,
+      "circ_sd_min": 190.56579474228516,
+      "share_near_mode": 0.76,
+      "share_same_minute": 0.52,
+      "clusters": 5,
+      "mean_time": 1386.8151186955624,
+      "drift_min": 9.190199458911593
+    },
+    {
+      "day": 20,
+      "n": 50,
+      "r": 0.6115485942931593,
+      "circ_sd_min": 227.28700254894952,
+      "share_near_mode": 0.7,
+      "share_same_minute": 0.5,
+      "clusters": 3,
+      "mean_time": 1386.381403826997,
+      "drift_min": 0.43371486856540287
+    },
+    {
+      "day": 21,
+      "n": 48,
+      "r": 0.739630326671784,
+      "circ_sd_min": 177.99865836442362,
+      "share_near_mode": 0.75,
+      "share_same_minute": 0.6666666666666666,
+      "clusters": 3,
+      "mean_time": 1378.8051488797955,
+      "drift_min": 7.576254947201505
+    },
+    {
+      "day": 22,
+      "n": 50,
+      "r": 0.6439751806282601,
+      "circ_sd_min": 215.0160526819926,
+      "share_near_mode": 0.74,
+      "share_same_minute": 0.62,
+      "clusters": 4,
+      "mean_time": 1396.6729476993983,
+      "drift_min": 17.86779881960274
+    },
+    {
+      "day": 23,
+      "n": 50,
+      "r": 0.6142422604202429,
+      "circ_sd_min": 226.26906215692998,
+      "share_near_mode": 0.58,
+      "share_same_minute": 0.4,
+      "clusters": 4,
+      "mean_time": 1312.8743575299834,
+      "drift_min": 83.79859016941487
+    },
+    {
+      "day": 24,
+      "n": 48,
+      "r": 0.6523599644639536,
+      "circ_sd_min": 211.83235216587508,
+      "share_near_mode": 0.5416666666666666,
+      "share_same_minute": 0.5416666666666666,
+      "clusters": 5,
+      "mean_time": 1160.3591413324082,
+      "drift_min": 152.51521619757523
+    },
+    {
+      "day": 25,
+      "n": 50,
+      "r": 0.7380700181363068,
+      "circ_sd_min": 178.6207359477412,
+      "share_near_mode": 0.34,
+      "share_same_minute": 0.34,
+      "clusters": 4,
+      "mean_time": 1192.7623523481784,
+      "drift_min": 32.40321101577024
+    },
+    {
+      "day": 26,
+      "n": 50,
+      "r": 0.7101759694947661,
+      "circ_sd_min": 189.61146267480976,
+      "share_near_mode": 0.42,
+      "share_same_minute": 0.3,
+      "clusters": 5,
+      "mean_time": 1256.8212426185007,
+      "drift_min": 64.05889027032231
+    },
+    {
+      "day": 27,
+      "n": 50,
+      "r": 0.8208682392746037,
+      "circ_sd_min": 144.00021246372117,
+      "share_near_mode": 0.4,
+      "share_same_minute": 0.28,
+      "clusters": 3,
+      "mean_time": 1262.079373908631,
+      "drift_min": 5.258131290130223
+    },
+    {
+      "day": 28,
+      "n": 47,
+      "r": 0.8229872700122273,
+      "circ_sd_min": 143.05673608743686,
+      "share_near_mode": 0.7872340425531915,
+      "share_same_minute": 0.5319148936170213,
+      "clusters": 4,
+      "mean_time": 1399.2695572810642,
+      "drift_min": 137.19018337243324
+    },
+    {
+      "day": 29,
+      "n": 50,
+      "r": 0.8754691719806879,
+      "circ_sd_min": 118.19955274940212,
+      "share_near_mode": 0.82,
+      "share_same_minute": 0.56,
+      "clusters": 4,
+      "mean_time": 1399.2357111446615,
+      "drift_min": 0.03384613640264433
+    },
+    {
+      "day": 30,
+      "n": 50,
+      "r": 0.788414166324372,
+      "circ_sd_min": 158.0306046942936,
+      "share_near_mode": 0.74,
+      "share_same_minute": 0.64,
+      "clusters": 3,
+      "mean_time": 1368.2683229095587,
+      "drift_min": 30.967388235102817
+    }
+  ]
+}

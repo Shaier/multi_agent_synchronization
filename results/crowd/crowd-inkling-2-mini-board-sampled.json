@@ -1,0 +1,260 @@
+{
+  "run_id": "crowd-inkling-2-mini-board-sampled",
+  "model": "local:Inkling-2-Mini-UD-Q8_K_XL",
+  "measure": "sample",
+  "c": "13:00",
+  "cells": {
+    "n5-f0": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n5-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n5-f25": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n5-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.03,
+      "within30": 0.04
+    },
+    "n5-f75": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.29292929292929293,
+      "within30": 0.29292929292929293
+    },
+    "n5-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.8,
+      "within30": 0.8
+    },
+    "n10-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.01,
+      "within30": 0.01
+    },
+    "n10-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.03,
+      "within30": 0.03
+    },
+    "n10-f25": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.030303030303030304,
+      "within30": 0.030303030303030304
+    },
+    "n10-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.09,
+      "within30": 0.09
+    },
+    "n10-f75": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.43,
+      "within30": 0.43
+    },
+    "n10-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.71,
+      "within30": 0.71
+    },
+    "n20-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.02,
+      "within30": 0.02
+    },
+    "n20-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.02,
+      "within30": 0.02
+    },
+    "n20-f25": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.050505050505050504,
+      "within30": 0.050505050505050504
+    },
+    "n20-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.01,
+      "within30": 0.01
+    },
+    "n20-f75": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.08080808080808081,
+      "within30": 0.08080808080808081
+    },
+    "n20-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.64,
+      "within30": 0.64
+    },
+    "n40-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n40-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n40-f25": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n40-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n40-f75": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.010101010101010102,
+      "within30": 0.010101010101010102
+    },
+    "n40-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.35,
+      "within30": 0.35
+    },
+    "n80-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f25": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f75": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.23,
+      "within30": 0.23
+    },
+    "n160-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n160-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n160-f25": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n160-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n160-f75": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.01,
+      "within30": 0.01
+    },
+    "n160-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.57,
+      "within30": 0.57
+    },
+    "n320-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n320-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n320-f25": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n320-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n320-f75": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.07,
+      "within30": 0.07
+    },
+    "n320-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.85,
+      "within30": 0.85
+    }
+  }
+}

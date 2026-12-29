@@ -1,0 +1,44 @@
+{
+  "run_id": "crowd-qwen3.5-2b-team-sampled",
+  "model": "local:Qwen3.5-2B-Q8_0",
+  "measure": "sample",
+  "c": "13:00",
+  "cells": {
+    "n80-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.09,
+      "within30": 0.09
+    },
+    "n80-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.04,
+      "within30": 0.04
+    },
+    "n80-f25": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.03,
+      "within30": 0.03
+    },
+    "n80-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.08,
+      "within30": 0.08
+    },
+    "n80-f75": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.09,
+      "within30": 0.09
+    },
+    "n80-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.32,
+      "within30": 0.32
+    }
+  }
+}

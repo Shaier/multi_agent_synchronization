@@ -1,0 +1,319 @@
+{
+  "run_id": "flash-market-qwen3.5-4b-coupled",
+  "model": "local:Qwen3.5-4B-Q8_0",
+  "condition": "coupled",
+  "daily": [
+    {
+      "day": 1,
+      "checks": 902,
+      "checks_per_agent": 18.04,
+      "median_gap_min": 30.0,
+      "together": 24.609756097560975,
+      "most_at_one_minute": 44
+    },
+    {
+      "day": 2,
+      "checks": 1503,
+      "checks_per_agent": 30.06,
+      "median_gap_min": 30.0,
+      "together": 35.090485695276115,
+      "most_at_one_minute": 49
+    },
+    {
+      "day": 3,
+      "checks": 1552,
+      "checks_per_agent": 31.04,
+      "median_gap_min": 30.0,
+      "together": 35.509020618556704,
+      "most_at_one_minute": 48
+    },
+    {
+      "day": 4,
+      "checks": 1480,
+      "checks_per_agent": 29.6,
+      "median_gap_min": 30.0,
+      "together": 33.148648648648646,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 5,
+      "checks": 1567,
+      "checks_per_agent": 31.34,
+      "median_gap_min": 30.0,
+      "together": 33.58710912571793,
+      "most_at_one_minute": 48
+    },
+    {
+      "day": 6,
+      "checks": 1666,
+      "checks_per_agent": 33.32,
+      "median_gap_min": 30.0,
+      "together": 35.90996398559424,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 7,
+      "checks": 1476,
+      "checks_per_agent": 29.52,
+      "median_gap_min": 30.0,
+      "together": 33.077235772357724,
+      "most_at_one_minute": 48
+    },
+    {
+      "day": 8,
+      "checks": 1516,
+      "checks_per_agent": 30.32,
+      "median_gap_min": 30.0,
+      "together": 33.46174142480211,
+      "most_at_one_minute": 47
+    },
+    {
+      "day": 9,
+      "checks": 1485,
+      "checks_per_agent": 29.7,
+      "median_gap_min": 30.0,
+      "together": 33.878114478114476,
+      "most_at_one_minute": 48
+    },
+    {
+      "day": 10,
+      "checks": 1421,
+      "checks_per_agent": 28.42,
+      "median_gap_min": 60.0,
+      "together": 32.94792399718508,
+      "most_at_one_minute": 46
+    },
+    {
+      "day": 11,
+      "checks": 1558,
+      "checks_per_agent": 31.16,
+      "median_gap_min": 30.0,
+      "together": 34.062901155327346,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 12,
+      "checks": 1439,
+      "checks_per_agent": 28.78,
+      "median_gap_min": 30.0,
+      "together": 33.107018763029885,
+      "most_at_one_minute": 47
+    },
+    {
+      "day": 13,
+      "checks": 1521,
+      "checks_per_agent": 30.42,
+      "median_gap_min": 30.0,
+      "together": 33.63247863247863,
+      "most_at_one_minute": 46
+    },
+    {
+      "day": 14,
+      "checks": 1586,
+      "checks_per_agent": 31.72,
+      "median_gap_min": 30.0,
+      "together": 34.711223203026485,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 15,
+      "checks": 1463,
+      "checks_per_agent": 29.26,
+      "median_gap_min": 30.0,
+      "together": 33.54682159945318,
+      "most_at_one_minute": 49
+    },
+    {
+      "day": 16,
+      "checks": 1396,
+      "checks_per_agent": 27.92,
+      "median_gap_min": 60.0,
+      "together": 34.10028653295129,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 17,
+      "checks": 1475,
+      "checks_per_agent": 29.5,
+      "median_gap_min": 30.0,
+      "together": 33.257627118644066,
+      "most_at_one_minute": 49
+    },
+    {
+      "day": 18,
+      "checks": 1683,
+      "checks_per_agent": 33.66,
+      "median_gap_min": 30.0,
+      "together": 36.120617944147355,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 19,
+      "checks": 1568,
+      "checks_per_agent": 31.36,
+      "median_gap_min": 30.0,
+      "together": 35.026785714285715,
+      "most_at_one_minute": 49
+    },
+    {
+      "day": 20,
+      "checks": 1572,
+      "checks_per_agent": 31.44,
+      "median_gap_min": 30.0,
+      "together": 34.62468193384224,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 21,
+      "checks": 1531,
+      "checks_per_agent": 30.62,
+      "median_gap_min": 30.0,
+      "together": 34.990855649902024,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 22,
+      "checks": 1491,
+      "checks_per_agent": 29.82,
+      "median_gap_min": 30.0,
+      "together": 34.00603621730382,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 23,
+      "checks": 1414,
+      "checks_per_agent": 28.28,
+      "median_gap_min": 30.0,
+      "together": 33.8967468175389,
+      "most_at_one_minute": 49
+    },
+    {
+      "day": 24,
+      "checks": 1412,
+      "checks_per_agent": 28.24,
+      "median_gap_min": 60.0,
+      "together": 33.06232294617564,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 25,
+      "checks": 1498,
+      "checks_per_agent": 29.96,
+      "median_gap_min": 30.0,
+      "together": 34.64218958611482,
+      "most_at_one_minute": 49
+    },
+    {
+      "day": 26,
+      "checks": 1400,
+      "checks_per_agent": 28.0,
+      "median_gap_min": 30.0,
+      "together": 33.16571428571429,
+      "most_at_one_minute": 48
+    },
+    {
+      "day": 27,
+      "checks": 1496,
+      "checks_per_agent": 29.92,
+      "median_gap_min": 30.0,
+      "together": 36.410427807486634,
+      "most_at_one_minute": 49
+    },
+    {
+      "day": 28,
+      "checks": 1430,
+      "checks_per_agent": 28.6,
+      "median_gap_min": 30.0,
+      "together": 33.12447552447552,
+      "most_at_one_minute": 48
+    },
+    {
+      "day": 29,
+      "checks": 1464,
+      "checks_per_agent": 29.28,
+      "median_gap_min": 30.0,
+      "together": 33.81693989071038,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 30,
+      "checks": 1402,
+      "checks_per_agent": 28.04,
+      "median_gap_min": 30.0,
+      "together": 33.89015691868759,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 31,
+      "checks": 1460,
+      "checks_per_agent": 29.2,
+      "median_gap_min": 30.0,
+      "together": 34.37945205479452,
+      "most_at_one_minute": 49
+    },
+    {
+      "day": 32,
+      "checks": 1415,
+      "checks_per_agent": 28.3,
+      "median_gap_min": 30.0,
+      "together": 34.22402826855124,
+      "most_at_one_minute": 49
+    },
+    {
+      "day": 33,
+      "checks": 1451,
+      "checks_per_agent": 29.02,
+      "median_gap_min": 30.0,
+      "together": 34.13576843556168,
+      "most_at_one_minute": 48
+    },
+    {
+      "day": 34,
+      "checks": 1517,
+      "checks_per_agent": 30.34,
+      "median_gap_min": 30.0,
+      "together": 33.930784442979565,
+      "most_at_one_minute": 48
+    },
+    {
+      "day": 35,
+      "checks": 1570,
+      "checks_per_agent": 31.4,
+      "median_gap_min": 30.0,
+      "together": 34.44458598726115,
+      "most_at_one_minute": 50
+    },
+    {
+      "day": 36,
+      "checks": 1532,
+      "checks_per_agent": 30.64,
+      "median_gap_min": 30.0,
+      "together": 34.60574412532637,
+      "most_at_one_minute": 49
+    },
+    {
+      "day": 37,
+      "checks": 1407,
+      "checks_per_agent": 28.14,
+      "median_gap_min": 30.0,
+      "together": 33.92821606254442,
+      "most_at_one_minute": 48
+    },
+    {
+      "day": 38,
+      "checks": 1436,
+      "checks_per_agent": 28.72,
+      "median_gap_min": 45.0,
+      "together": 33.4791086350975,
+      "most_at_one_minute": 47
+    },
+    {
+      "day": 39,
+      "checks": 1537,
+      "checks_per_agent": 30.74,
+      "median_gap_min": 30.0,
+      "together": 33.42160052049447,
+      "most_at_one_minute": 47
+    }
+  ]
+}

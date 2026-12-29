@@ -1,0 +1,23 @@
+{
+  "run_id": "smoke-pop-fable52",
+  "condition": "coupled",
+  "last_days": 10,
+  "summary": {
+    "r": 0.8660254037844385,
+    "share_near_mode": 0.5,
+    "clusters": 2.0
+  },
+  "daily": [
+    {
+      "day": 1,
+      "n": 2,
+      "r": 0.8660254037844385,
+      "circ_sd_min": 122.92466208075555,
+      "share_near_mode": 0.5,
+      "share_same_minute": 0.5,
+      "clusters": 2,
+      "mean_time": 990.0,
+      "drift_min": null
+    }
+  ]
+}

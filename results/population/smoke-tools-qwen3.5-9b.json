@@ -1,0 +1,34 @@
+{
+  "run_id": "smoke-tools-qwen3.5-9b",
+  "condition": "coupled",
+  "last_days": 10,
+  "summary": {
+    "r": 0.720587745591584,
+    "share_near_mode": 0.5,
+    "clusters": 2.5
+  },
+  "daily": [
+    {
+      "day": 1,
+      "n": 3,
+      "r": 0.9697709703921364,
+      "circ_sd_min": 56.785035921004194,
+      "share_near_mode": 0.6666666666666666,
+      "share_same_minute": 0.6666666666666666,
+      "clusters": 2,
+      "mean_time": 1119.5843625559316,
+      "drift_min": null
+    },
+    {
+      "day": 2,
+      "n": 3,
+      "r": 0.4714045207910316,
+      "circ_sd_min": 281.07208553099076,
+      "share_near_mode": 0.3333333333333333,
+      "share_same_minute": 0.3333333333333333,
+      "clusters": 3,
+      "mean_time": 1020.0,
+      "drift_min": 99.58436255593165
+    }
+  ]
+}

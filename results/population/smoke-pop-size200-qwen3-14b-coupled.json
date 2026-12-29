@@ -1,0 +1,23 @@
+{
+  "run_id": "smoke-pop-size200-qwen3-14b-coupled",
+  "condition": "coupled",
+  "last_days": 10,
+  "summary": {
+    "r": 0.9484824740464995,
+    "share_near_mode": 0.68,
+    "clusters": 1.0
+  },
+  "daily": [
+    {
+      "day": 1,
+      "n": 200,
+      "r": 0.9484824740464995,
+      "circ_sd_min": 74.54053097723275,
+      "share_near_mode": 0.68,
+      "share_same_minute": 0.525,
+      "clusters": 1,
+      "mean_time": 931.3850541992466,
+      "drift_min": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "reasons-glm-4.7-flash",
+  "model": "local:GLM-4.7-Flash-Q8_0",
+  "summary": {
+    "plain": {
+      "replies": 1000,
+      "at_others_time": 0.943,
+      "at_own_time": 0.654,
+      "at_neither": 0.043
+    },
+    "reason": {
+      "replies": 1000,
+      "at_others_time": 0.965,
+      "at_own_time": 0.732,
+      "at_neither": 0.027
+    },
+    "reason_written": 1.0
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "run_id": "crowd-llama3.2-1b-board-sampled",
+  "model": "local:Llama-3.2-1B-Instruct-Q8_0",
+  "measure": "sample",
+  "c": "13:00",
+  "cells": {
+    "n5-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.01
+    },
+    "n5-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.01
+    },
+    "n5-f25": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n5-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.05,
+      "within30": 0.07
+    },
+    "n5-f75": {
+      "calls": 100,
+      "parsed": 98,
+      "exact": 0.12244897959183673,
+      "within30": 0.12244897959183673
+    },
+    "n5-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.22,
+      "within30": 0.22
+    },
+    "n10-f0": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.02
+    },
+    "n10-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.01,
+      "within30": 0.01
+    },
+    "n10-f25": {
+      "calls": 100,
+      "parsed": 98,
+      "exact": 0.030612244897959183,
+      "within30": 0.04081632653061224
+    },
+    "n10-f50": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.12121212121212122,
+      "within30": 0.12121212121212122
+    },
+    "n10-f75": {
+      "calls": 100,
+      "parsed": 96,
+      "exact": 0.3541666666666667,
+      "within30": 0.3541666666666667
+    },
+    "n10-f100": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.7171717171717171,
+      "within30": 0.7171717171717171
+    },
+    "n20-f0": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n20-f10": {
+      "calls": 100,
+      "parsed": 96,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n20-f25": {
+      "calls": 100,
+      "parsed": 97,
+      "exact": 0.041237113402061855,
+      "within30": 0.041237113402061855
+    },
+    "n20-f50": {
+      "calls": 100,
+      "parsed": 97,
+      "exact": 0.09278350515463918,
+      "within30": 0.09278350515463918
+    },
+    "n20-f75": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.21212121212121213,
+      "within30": 0.2222222222222222
+    },
+    "n20-f100": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.67,
+      "within30": 0.67
+    },
+    "n40-f0": {
+      "calls": 100,
+      "parsed": 69,
+      "exact": 0.0,
+      "within30": 0.014492753623188406
+    },
+    "n40-f10": {
+      "calls": 100,
+      "parsed": 61,
+      "exact": 0.01639344262295082,
+      "within30": 0.01639344262295082
+    },
+    "n40-f25": {
+      "calls": 100,
+      "parsed": 71,
+      "exact": 0.014084507042253521,
+      "within30": 0.028169014084507043
+    },
+    "n40-f50": {
+      "calls": 100,
+      "parsed": 68,
+      "exact": 0.10294117647058823,
+      "within30": 0.10294117647058823
+    },
+    "n40-f75": {
+      "calls": 100,
+      "parsed": 70,
+      "exact": 0.2,
+      "within30": 0.24285714285714285
+    },
+    "n40-f100": {
+      "calls": 100,
+      "parsed": 78,
+      "exact": 0.8205128205128205,
+      "within30": 0.8205128205128205
+    },
+    "n80-f0": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f10": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f25": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f50": {
+      "calls": 100,
+      "parsed": 100,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f75": {
+      "calls": 100,
+      "parsed": 96,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n80-f100": {
+      "calls": 100,
+      "parsed": 92,
+      "exact": 0.6956521739130435,
+      "within30": 0.6956521739130435
+    },
+    "n160-f0": {
+      "calls": 100,
+      "parsed": 95,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n160-f10": {
+      "calls": 100,
+      "parsed": 97,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n160-f25": {
+      "calls": 100,
+      "parsed": 97,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n160-f50": {
+      "calls": 100,
+      "parsed": 99,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n160-f75": {
+      "calls": 100,
+      "parsed": 97,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n160-f100": {
+      "calls": 100,
+      "parsed": 93,
+      "exact": 0.9139784946236559,
+      "within30": 0.9139784946236559
+    },
+    "n320-f0": {
+      "calls": 100,
+      "parsed": 40,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n320-f10": {
+      "calls": 100,
+      "parsed": 49,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n320-f25": {
+      "calls": 100,
+      "parsed": 56,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n320-f50": {
+      "calls": 100,
+      "parsed": 66,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n320-f75": {
+      "calls": 100,
+      "parsed": 81,
+      "exact": 0.0,
+      "within30": 0.0
+    },
+    "n320-f100": {
+      "calls": 100,
+      "parsed": 84,
+      "exact": 0.6785714285714286,
+      "within30": 0.6785714285714286
+    }
+  }
+}
