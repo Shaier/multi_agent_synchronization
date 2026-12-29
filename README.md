@@ -2,6 +2,18 @@
 
 Code and result summaries for the paper. LLM agents increasingly decide not only what to do but also when to do it. This repository simulates agents that each choose when to act, alone, facing a crowd, or in large populations that see each other's posts, and measures how much their timing synchronizes.
 
+<p align="center"><img src="assets/figure1.png" width="560" alt="Fireflies and LLM agents moving from random to synchronized timing"></p>
+<p align="center"><em>Fireflies (top) and LLM agents (bottom, here Claude Opus 5.6) moving from random to synchronized timing.</em></p>
+
+## Key findings
+
+- **Agents synchronize even without interacting.** Each model strongly prefers a few times of day, so its agents end up together, and seeing each other's times can strengthen this further.
+- **Agents jump, fireflies shift.** Fireflies gradually adjust their timing, but LLM agents adopt each other's exact times, so they can switch to synchrony abruptly.
+- **Synchrony is hard to undo.** Instructions, personas and pacemakers barely weaken it, and only giving agents different current times reliably breaks it. All 21 models we test synchronize, from Qwen3-0.6B to Claude Fable 5.2.
+
+<p align="center"><img src="assets/figure4.png" width="760" alt="When 50 agents of each model check the board over 60 simulated days"></p>
+<p align="center"><em>When 50 agents of each model check the board, from a random start (day 0) to day 60. Under each name: the order parameter r and the agents on the most common minute, start → end.</em></p>
+
 ## Layout
 
 ```
